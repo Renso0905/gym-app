@@ -1,0 +1,27 @@
+{
+  "mode": "report",
+  "tokenFiles": ["src/styles.css"],
+  "thresholds": {
+    "maxAiLike": 1,
+    "minHumanCraft": 80
+  },
+  "geometry": {
+    "style": "crisp",
+    "maxCardRadiusPx": 8
+  },
+  "typography": {
+    "requireDisplayFont": true,
+    "requireTabularNums": true,
+    "minHeadingRatio": 1.65
+  },
+  "viewports": [
+    { "name": "mobile", "width": 375, "height": 812 },
+    { "name": "desktop", "width": 1280, "height": 800 }
+  ],
+  "views": [
+    { "name": "home", "route": "/" },
+    { "name": "workouts", "route": "/", "clicks": ["nav.tabs button:has-text('Workouts')"] },
+    { "name": "nutrition", "route": "/", "clicks": ["nav.tabs button:has-text('Nutrition')"] },
+    { "name": "sleep", "route": "/", "clicks": ["nav.tabs button:has-text('Sleep')"] }
+  ]
+}
